@@ -2,8 +2,6 @@
 
 My solutions to the [Advent of Code 2026](https://adventofcode.com/2026) puzzles, written in Python 3.
 
-I'm using this repository to practise Python, improve my problem-solving skills, and learn through daily coding challenges.
-
 ## Progress
 
 | Day | Puzzle | Part 1 | Part 2 |
