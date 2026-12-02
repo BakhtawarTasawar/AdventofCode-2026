@@ -1,0 +1,7 @@
+# Personal Advent of Code inputs
+**/*input*.txt
+**/input.txt
+
+# Python cache
+__pycache__/
+*.pyc
