@@ -23,8 +23,10 @@ _The table is updated as I solve each day._
 - Testing each solution on the puzzle's own examples before running the real input.
 - Cross-checking a result with a second method when something looks wrong.
 
+
 ## Repository structure
 
+```text
 AdventofCode-2026/
 ├── README.md
 ├── .gitignore
@@ -38,6 +40,7 @@ AdventofCode-2026/
 │   ├── part1.py
 │   └── part2.py
 └── ...
+```
 
 ## How to run
 
