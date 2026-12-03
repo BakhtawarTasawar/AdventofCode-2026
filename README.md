@@ -8,14 +8,14 @@ My solutions to the [Advent of Code 2026](https://adventofcode.com/2026) puzzles
 |-----|--------|:------:|:------:|
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ |
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ |
-| 3 | [Day 3](https://adventofcode.com/2026/day/3) | – | – |
-
+| 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ |
 _The table is updated as I solve each day._
 
 ## Approach
 
-- **Day 1 – Dusty Shed:** counting how often each ID appears with `collections.Counter`, then picking the most and least common IDs. The code checks for ties at the boundary so the answer is never ambiguous.
-- **Day 2 – Fulminating Farmland:** modular arithmetic to measure distances around a repeating cycle of six colors, and a greedy strategy that chooses the longest available move at each step.
+- **Day 1 – Dusty Shed:** Part 1 counts how often each ID appears with `collections.Counter` and multiplies the three most common IDs. Part 2 does the same for the three least common. The code checks for ties at the boundary, so the answer is never ambiguous.
+- **Day 2 – Fulminating Farmland:** Part 1 uses modular arithmetic to measure distances around a repeating cycle of six colors. Part 2 uses a greedy strategy that picks the longest available move at each step.
+- **Day 3 – Foggy Forest:** Part 1 stores tree positions in a set and counts grid-aligned squares by their top-left corner. Part 2 rotates an edge vector by 90° to find tilted squares, cross-checked with a second, diagonal-based method.
 
 ## What I'm learning
 
@@ -25,7 +25,6 @@ _The table is updated as I solve each day._
 
 ## Repository structure
 
-```text
 AdventofCode-2026/
 ├── README.md
 ├── .gitignore
@@ -35,8 +34,10 @@ AdventofCode-2026/
 ├── day_02/
 │   ├── part1.py
 │   └── part2.py
+├── day_03/
+│   ├── part1.py
+│   └── part2.py
 └── ...
-```
 
 ## How to run
 
