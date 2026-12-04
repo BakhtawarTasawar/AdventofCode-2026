@@ -9,6 +9,7 @@ My solutions to the [Advent of Code 2026](https://adventofcode.com/2026) puzzles
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ |
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ |
 | 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ |
+| 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ |
 _The table is updated as I solve each day._
 
 ## Approach
@@ -16,12 +17,13 @@ _The table is updated as I solve each day._
 - **Day 1 – Dusty Shed:** Part 1 counts how often each ID appears with `collections.Counter` and multiplies the three most common IDs. Part 2 does the same for the three least common. The code checks for ties at the boundary, so the answer is never ambiguous.
 - **Day 2 – Fulminating Farmland:** Part 1 uses modular arithmetic to measure distances around a repeating cycle of six colors. Part 2 uses a greedy strategy that picks the longest available move at each step.
 - **Day 3 – Foggy Forest:** Part 1 stores tree positions in a set and counts grid-aligned squares by their top-left corner. Part 2 rotates an edge vector by 90° to find tilted squares, cross-checked with a second, diagonal-based method.
-
+- **Day 4 – Perilous Pier:** Part 1 finds the shortest repeating instruction list for each barcode by testing repeat lengths and checking that known colors in the same slot never conflict. Part 2 applies the same idea to the one long barcode, cross-checked with a second, slicing-based method.
 ## What I'm learning
 
 - Reading input from a file and validating it before trusting the results.
 - Testing each solution on the puzzle's own examples before running the real input.
 - Cross-checking a result with a second method when something looks wrong.
+
 
 
 ## Repository structure
@@ -39,8 +41,12 @@ AdventofCode-2026/
 ├── day_03/
 │   ├── part1.py
 │   └── part2.py
+├── day_04/
+│   ├── part1.py
+│   └── part2.py
 └── ...
 ```
+
 
 ## How to run
 
