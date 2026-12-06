@@ -10,14 +10,20 @@ My solutions to the [Advent of Code 2026](https://adventofcode.com/2026) puzzles
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ |
 | 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ |
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ |
+| 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ |
+| 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ |
+
 _The table is updated as I solve each day._
 
 ## Approach
 
 - **Day 1 – Dusty Shed:** Part 1 counts how often each ID appears with `collections.Counter` and multiplies the three most common IDs. Part 2 does the same for the three least common. The code checks for ties at the boundary, so the answer is never ambiguous.
 - **Day 2 – Fulminating Farmland:** Part 1 uses modular arithmetic to measure distances around a repeating cycle of six colors. Part 2 uses a greedy strategy that picks the longest available move at each step.
-- **Day 3 – Foggy Forest:** Part 1 stores tree positions in a set and counts grid-aligned squares by their top-left corner. Part 2 rotates an edge vector by 90° to find tilted squares, cross-checked with a second, diagonal-based method.
-- **Day 4 – Perilous Pier:** Part 1 finds the shortest repeating instruction list for each barcode by testing repeat lengths and checking that known colors in the same slot never conflict. Part 2 applies the same idea to the one long barcode, cross-checked with a second, slicing-based method.
+- **Day 3 – Foggy Forest:** Part 1 stores tree positions in a set and counts grid-aligned squares by their top-left corner. Part 2 rotates an edge vector by 90° to find tilted squares.
+- **Day 4 – Perilous Pier:** Part 1 finds the shortest repeating instruction list for each barcode by testing repeat lengths and checking that known colors in the same slot never conflict. Part 2 applies the same idea to the one long barcode.
+- **Day 5 – Rhythmic Factory:** Part 1 grows a set of reachable numbers one button press at a time, up to three presses. Part 2 removes the press limit and adds a four-digit screen cap, using a queue-based search until no new number appears.
+- **Day 6 – Obscured Airfield:** Part 1 treats the wiring list as a graph, finds the four corner lights, and locates the middle by distance from the corners. Part 2 uses three lights with known coordinates to work out how the grid is rotated, flipped and scaled.
+
 ## What I'm learning
 
 - Reading input from a file and validating it before trusting the results.
@@ -42,6 +48,12 @@ AdventofCode-2026/
 │   ├── part1.py
 │   └── part2.py
 ├── day_04/
+│   ├── part1.py
+│   └── part2.py
+├── day_05/
+│   ├── part1.py
+│   └── part2.py
+├── day_06/
 │   ├── part1.py
 │   └── part2.py
 └── ...
