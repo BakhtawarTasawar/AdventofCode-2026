@@ -12,6 +12,7 @@ My solutions to the [Advent of Code 2026](https://adventofcode.com/2026) puzzles
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ |
 | 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ |
 | 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ |
+| 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ |
 
 _The table is updated as I solve each day._
 
@@ -23,7 +24,7 @@ _The table is updated as I solve each day._
 - **Day 4 – Perilous Pier:** Part 1 finds the shortest repeating instruction list for each barcode by testing repeat lengths and checking that known colors in the same slot never conflict. Part 2 applies the same idea to the one long barcode.
 - **Day 5 – Rhythmic Factory:** Part 1 grows a set of reachable numbers one button press at a time, up to three presses. Part 2 removes the press limit and adds a four-digit screen cap, using a queue-based search until no new number appears.
 - **Day 6 – Obscured Airfield:** Part 1 treats the wiring list as a graph, finds the four corner lights, and locates the middle by distance from the corners. Part 2 uses three lights with known coordinates to work out how the grid is rotated, flipped and scaled.
-
+- **Day 7 – Lava Flows:** Part 1 treats each instruction as a true fact about positions and uses it forwards and backwards until `SHOVEL` is determined. Part 2 solves all instructions together as exact equations to find `X`, which depends on groups of locations that can't be worked out one at a time.
 ## What I'm learning
 
 - Reading input from a file and validating it before trusting the results.
@@ -54,6 +55,9 @@ AdventofCode-2026/
 │   ├── part1.py
 │   └── part2.py
 ├── day_06/
+│   ├── part1.py
+│   └── part2.py
+├── day_07/
 │   ├── part1.py
 │   └── part2.py
 └── ...
