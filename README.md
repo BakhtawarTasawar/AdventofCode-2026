@@ -8,10 +8,10 @@ A collection of Python 3 solutions and algorithmic notes for [Advent of Code 202
 | :--- | :--- |
 | Event completion | 12 / 12 days |
 | Stars earned | 24 / 24 ⭐ |
-| Pakistan community leaderboard (local score) | **3rd place** |
-| Local score | **4,719 points** |
+| Pakistan community leaderboard | **3rd place** |
+| Score | **4,719 points** |
 
-![Advent of Code 2026 Pakistan community leaderboard showing Bakhtawar Tasawar in third place with 4,719 points and all 24 stars](assets/leaderboard.webp)
+![Advent of Code 2026 Leaderboard](assets/leaderboard.webp.png)
 
 *Leaderboard snapshot, December 12, 2026. The ranking is specific to the Pakistan community's private leaderboard, not a national or global ranking.*
 
