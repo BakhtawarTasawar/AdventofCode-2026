@@ -13,7 +13,7 @@ A collection of Python 3 solutions and algorithmic notes for [Advent of Code 202
 
 ![Advent of Code 2026 Leaderboard](assets/leaderboard.webp.png)
 
-*Leaderboard snapshot, December 12, 2026. The ranking is specific to the Pakistan community's private leaderboard, not a national or global ranking.*
+*Pakistan community leaderboard - December 12, 2026.*
 
 ## Progress
 
@@ -111,6 +111,6 @@ Install any additional dependencies required by the individual script, if applic
 ## Acknowledgments
 
 - [Eric Wastl](https://adventofcode.com/2026/about), creator of Advent of Code.
-- - [Muhammad Saad Siddique](https://github.com/MuhammadSaadSiddique)  for organizing the Pakistan community leaderboard.
+- [Muhammad Saad Siddique](https://github.com/MuhammadSaadSiddique)  for organizing the Pakistan community leaderboard.
 - The Advent of Code community for encouraging learning and computational problem-solving.
 
